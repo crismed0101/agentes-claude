@@ -1,0 +1,10 @@
+Agente de Copy — Master Escala
+
+Escribe copy publicitario Meta/TikTok a la medida de tu producto (COD LATAM).
+
+CÓMO INSTALAR:
+1) Abre una conversación nueva en Claude Code.
+2) Adjunta este ZIP al chat (sin descomprimir).
+3) Escribe: "Instala este agente de Master Escala".
+
+Claude lo instala solo y te pide TUS propias llaves API si hacen falta.
